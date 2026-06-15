@@ -1,0 +1,38 @@
+{
+  "name": "tool-call-machine",
+  "version": "0.1.0",
+  "description": "Pure, framework-agnostic machine + app-control operations (open apps, files, processes, AppleScript). Usable in any project.",
+  "keywords": [
+    "os",
+    "automation",
+    "applescript",
+    "app-control",
+    "macos",
+    "agent",
+    "tools"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/omatsetyadi/tool-call-machine.git"
+  },
+  "homepage": "https://github.com/omatsetyadi/tool-call-machine#readme",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^6.0.0",
+    "vitest": "^3.2.6"
+  }
+}
